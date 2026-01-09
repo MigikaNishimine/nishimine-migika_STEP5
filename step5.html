@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript演習</title>
+    <style>
+        /* 簡単な見た目の調整 */
+        #displayArea { min-height: 20px; border: 1px solid #ccc; padding: 10px; margin: 10px 0; }
+        .highlight { background-color: yellow; font-weight: bold; }
+        table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+        th, td { border: 1px solid #000; padding: 8px; text-align: left; }
+    </style>
+</head>
+<body>
+
+    <h1>JavaScript Step5用画面</h1>
+
+    <input type="text" id="textBox" placeholder="ここに入力">
+    <button id="showButton">表示 / ハイライト切替</button>
+    <button id="bgButton">背景色を変更</button>
+
+    <div id="displayArea">ここにテキストが表示されます</div>
+
+    <table id="myTable">
+        <thead>
+            <tr>
+                <th>内容</th>
+                <th>操作</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+
+    <script src="step5.js"></script>
+</body>
+</html>
